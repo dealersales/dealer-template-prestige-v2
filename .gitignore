@@ -1,0 +1,5 @@
+template/config.php
+template/cache/
+template/demo_site/
+template/demo-static/
+.DS_Store
